@@ -1,0 +1,409 @@
+{
+  "items": [
+    {
+      "id": "p1",
+      "src": "images/rr_velar_belgravia_edition_27my_16_interior_140126-2.jpg",
+      "alt": "",
+      "x": 30,
+      "y": 75,
+      "w": 565,
+      "h": 317.9,
+      "z": 1
+    },
+    {
+      "id": "p2",
+      "src": "images/303105263_westminster_026_16x9.jpg",
+      "alt": "",
+      "x": 230,
+      "y": 445,
+      "w": 450,
+      "h": 253.2,
+      "z": 2
+    },
+    {
+      "id": "p3",
+      "src": "images/303105263_westminster_027_16x9.jpg",
+      "alt": "",
+      "x": 700,
+      "y": 470,
+      "w": 280,
+      "h": 157.5,
+      "z": 3
+    },
+    {
+      "id": "p4",
+      "src": "images/303105263_westminster_028_16x9.jpg",
+      "alt": "",
+      "x": 60,
+      "y": 635,
+      "w": 200,
+      "h": 112.5,
+      "z": 14
+    },
+    {
+      "id": "p7",
+      "src": "images/jaguar_type00_leaper_021224.jpg",
+      "alt": "",
+      "x": 645,
+      "y": 970,
+      "w": 345,
+      "h": 194.1,
+      "z": 15
+    },
+    {
+      "id": "p9",
+      "src": "images/jaguar_type00_interior_021224-2.jpg",
+      "alt": "",
+      "x": 30,
+      "y": 850,
+      "w": 590,
+      "h": 255.3,
+      "z": 4
+    },
+    {
+      "id": "p10",
+      "src": "images/jaguar_type00_soundbar_021224.jpg",
+      "alt": "",
+      "x": 545,
+      "y": 785,
+      "w": 215,
+      "h": 120.9,
+      "z": 5
+    },
+    {
+      "id": "p12",
+      "src": "images/def_classic_v8_works_210824_07.jpg",
+      "alt": "",
+      "x": 40,
+      "y": 1295,
+      "w": 460,
+      "h": 258.7,
+      "z": 6
+    },
+    {
+      "id": "p13",
+      "src": "images/def_classic_v8_works_210824_20.jpg",
+      "alt": "",
+      "x": 525,
+      "y": 1250,
+      "w": 320,
+      "h": 180,
+      "z": 7
+    },
+    {
+      "id": "p14",
+      "src": "images/def_classic_v8_works_210824_24.jpg",
+      "alt": "",
+      "x": 585,
+      "y": 1465,
+      "w": 295,
+      "h": 166.1,
+      "z": 8
+    },
+    {
+      "id": "p15",
+      "src": "images/def_classic_v8_works_210824_21.jpg",
+      "alt": "",
+      "x": 285,
+      "y": 1575,
+      "w": 315,
+      "h": 177.2,
+      "z": 16
+    },
+    {
+      "id": "p16",
+      "src": "images/def_26my_core_interior_25052025_02.jpg",
+      "alt": "",
+      "x": 45,
+      "y": 1820,
+      "w": 375,
+      "h": 210.9,
+      "z": 9
+    },
+    {
+      "id": "p17",
+      "src": "images/def_110_26my_exterior_25052025_03.jpg",
+      "alt": "",
+      "x": 445,
+      "y": 1860,
+      "w": 505,
+      "h": 284.1,
+      "z": 10
+    },
+    {
+      "id": "p18",
+      "src": "images/def_26my_core_interior_25052025_01.jpg",
+      "alt": "",
+      "x": 160,
+      "y": 2060,
+      "w": 310,
+      "h": 174.4,
+      "z": 11
+    },
+    {
+      "id": "p20",
+      "src": "images/27my_galway_green_f34_16x9_0.jpg",
+      "alt": "",
+      "x": 280,
+      "y": 2345,
+      "w": 595,
+      "h": 334.8,
+      "z": 17
+    },
+    {
+      "id": "p23",
+      "src": "images/rrs_sv_carbon_rear_crop_16x9_8k_sh009_pr.jpg",
+      "alt": "",
+      "x": 25,
+      "y": 2840,
+      "w": 500,
+      "h": 281.3,
+      "z": 12
+    },
+    {
+      "id": "p24",
+      "src": "images/rrs_sv_carbon_rear_on_16x9_8k_sh003_pr.jpg",
+      "alt": "",
+      "x": 580,
+      "y": 2895,
+      "w": 260,
+      "h": 146.3,
+      "z": 13
+    },
+    {
+      "id": "imx0z3vl8dxyt",
+      "src": "images/ds_26my_landmark_110625_01a.jpg",
+      "alt": "",
+      "x": 450,
+      "y": 3255,
+      "w": 550,
+      "h": 309.5,
+      "z": 19
+    },
+    {
+      "id": "imx0z4bmp8fr8",
+      "src": "images/sony-wh-1000xm5-4135e.webp",
+      "alt": "",
+      "x": 20,
+      "y": 3635,
+      "w": 260,
+      "h": 260,
+      "z": 20
+    },
+    {
+      "id": "imx0z4fizgyyj",
+      "src": "images/design_charger.webp",
+      "alt": "",
+      "x": 805,
+      "y": 3675,
+      "w": 160,
+      "h": 160,
+      "z": 21
+    },
+    {
+      "id": "imx0z4kyhkspy",
+      "src": "images/design_dfm_electric_board.webp",
+      "alt": "",
+      "x": 335,
+      "y": 3710,
+      "w": 440,
+      "h": 440,
+      "z": 22
+    },
+    {
+      "id": "imx0z4pv7w9hw",
+      "src": "images/ob_a016_m1--20190701_2020-may-13_03-47-03pm-000_customizedview2845264951a-2.webp",
+      "alt": "",
+      "x": 725,
+      "y": 4015,
+      "w": 175,
+      "h": 210,
+      "z": 23
+    },
+    {
+      "id": "imx0z5h14fjva",
+      "src": "images/flat2-2.webp",
+      "alt": "",
+      "x": 495,
+      "y": 4525,
+      "w": 390,
+      "h": 259.9,
+      "z": 25
+    },
+    {
+      "id": "imx0z5kb7bps2",
+      "src": "images/shot2.webp",
+      "alt": "",
+      "x": 65,
+      "y": 4385,
+      "w": 450,
+      "h": 675.2,
+      "z": 24
+    },
+    {
+      "id": "imx0z6cucmx3a",
+      "src": "images/shiseido_cgi-1a.webp",
+      "alt": "",
+      "x": 655,
+      "y": 5045,
+      "w": 300,
+      "h": 375,
+      "z": 26
+    },
+    {
+      "id": "imx0z6hy8kflj",
+      "src": "images/shiseido_total_revitalizer2-19292.webp",
+      "alt": "",
+      "x": 325,
+      "y": 5245,
+      "w": 300,
+      "h": 375.3,
+      "z": 27
+    },
+    {
+      "id": "imx0z6xbx86ko",
+      "src": "images/guerlain_eyelinerb2.webp",
+      "alt": "",
+      "x": 0,
+      "y": 5155,
+      "w": 300,
+      "h": 375,
+      "z": 28
+    },
+    {
+      "id": "imx0z77abkzbn",
+      "src": "images/estee_lauder_night_repair-1649-kopie.webp",
+      "alt": "",
+      "x": 30,
+      "y": 5805,
+      "w": 380,
+      "h": 475,
+      "z": 29
+    },
+    {
+      "id": "imx0z7d3arivq",
+      "src": "images/3_4_tree_wide-kopie2.webp",
+      "alt": "",
+      "x": 455,
+      "y": 5750,
+      "w": 495,
+      "h": 278.3,
+      "z": 30
+    },
+    {
+      "id": "imx0z8z8pp64v",
+      "src": "images/27my_galway_green_r34_16x9_0.jpg",
+      "alt": "",
+      "x": 10,
+      "y": 2290,
+      "w": 300,
+      "h": 168.7,
+      "z": 31
+    },
+    {
+      "id": "imx0zaaofg7ou",
+      "src": "images/27my_galway_green_side_16x9_0.jpg",
+      "alt": "",
+      "x": 680,
+      "y": 2610,
+      "w": 300,
+      "h": 168.8,
+      "z": 32
+    },
+    {
+      "id": "imx58zzyofcg0",
+      "src": "images/range-rover-sport-battersea-edition-dash-150426.jpg",
+      "alt": "",
+      "x": 25,
+      "y": 3155,
+      "w": 365,
+      "h": 205.4,
+      "z": 33,
+      "fx": 36.1
+    },
+    {
+      "id": "imx5990s0kefb",
+      "src": "images/l56026_75gl_303104383_024.jpeg",
+      "alt": "",
+      "x": 645,
+      "y": 10,
+      "w": 300,
+      "h": 300,
+      "z": 34,
+      "fx": 61.6,
+      "zoom": 2.84,
+      "fy": 100,
+      "hideMobile": true
+    },
+    {
+      "id": "imx59hv6lidyl",
+      "src": "images/estee_lauder_night_repair-3797-kopie.webp",
+      "alt": "",
+      "x": 245,
+      "y": 6215,
+      "w": 300,
+      "h": 168.5,
+      "z": 37
+    },
+    {
+      "id": "imx59i2owzx58",
+      "src": "images/3_4_portrait_tf.webp",
+      "alt": "",
+      "x": 625,
+      "y": 6065,
+      "w": 300,
+      "h": 375,
+      "z": 35
+    },
+    {
+      "id": "imx59ico0g9yb",
+      "src": "images/estee_lauder_night_repair-1500-kopie2.webp",
+      "alt": "",
+      "x": 85,
+      "y": 6330,
+      "w": 225,
+      "h": 281.3,
+      "z": 36
+    },
+    {
+      "id": "imx6il0rny4ka",
+      "src": "images/ortmzjkskv0fvpd8fvpbjkx0.avif",
+      "alt": "",
+      "x": 0,
+      "y": 6775,
+      "w": 300,
+      "h": 300,
+      "z": 37
+    },
+    {
+      "id": "imx6ildxtxl24",
+      "src": "images/zmrgdvyujthmbqwfrpcctmga0.webp",
+      "alt": "",
+      "x": 340,
+      "y": 6675,
+      "w": 635,
+      "h": 357.3,
+      "z": 38
+    },
+    {
+      "id": "imx6ilqlxbe0s",
+      "src": "images/mnl4x1k0rkdly0wmmgagtsa6xk.webp",
+      "alt": "",
+      "x": 425,
+      "y": 7050,
+      "w": 300,
+      "h": 300,
+      "z": 39
+    },
+    {
+      "id": "imx6imvpo0j9m",
+      "src": "images/hvnkyuehk57ct3crkhgfqc7ets8.jpg",
+      "alt": "",
+      "x": 100,
+      "y": 7175,
+      "w": 235,
+      "h": 235,
+      "z": 40
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>About &amp; Contact — Marian Galba</title>
+  <meta name="description" content="About me and how to get in touch.">
+  <link rel="preload" href="fonts/poppins-700-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="About &amp; Contact — Marian Galba">
+  <meta property="og:url" content="https://mariangalba.com/about.html">
+  <meta property="og:image" content="https://mariangalba.com/share-image.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="logo" href="index.html">mg</a>
+    <nav class="nav">
+      <a href="index.html">Work</a>
+      <a href="about.html" aria-current="page">About</a>
+    </nav>
+  </header>
+
+  <main class="about">
+    <div class="about-photo"><img src="images/portrait.jpg" alt="Portrait of Marian Galba" width="800" height="800"></div>
+
+    <div class="about-text">
+      <h1>About</h1>
+      <p class="lead">Marian Galba is a designer, 3D modeller and CGI artist creating photorealistic visuals of products and packaging, from beauty and fragrance to tech and automotive.</p>
+      <p>I work from whatever stage a project is at: finished 3D CAD, 2D drawings, or an idea that’s still taking shape. Where the design isn’t done yet, I help develop and model it, then light and render it like a studio shoot. The result is imagery ready for pitches, campaigns, e‑commerce and launches, often before the product physically exists.</p>
+      <p>With nearly a decade in 3D, including in-house automotive visualisation and design engineering, I understand how products are built, not just how they should look.</p>
+
+      <h2 id="contact">Contact</h2>
+      <ul class="contact-list">
+        <li><a href="mailto:hi@mariangalba.com">hi@mariangalba.com</a></li>
+        <li><a href="https://www.linkedin.com/in/marian-galba/" rel="noopener">LinkedIn</a></li>
+      </ul>
+
+      <!-- Contact form: messages are delivered by Web3Forms (web3forms.com) to the email linked to the access key below -->
+      <form class="contact-form" id="contact-form" action="https://api.web3forms.com/submit" method="POST">
+        <input type="hidden" name="access_key" value="bc8b73c2-33c5-48ab-ae6c-26ce87402291">
+        <input type="hidden" name="subject" value="New message from mariangalba.com">
+        <input type="hidden" name="from_name" value="mariangalba.com">
+        <input type="checkbox" name="botcheck" class="bot-field" tabindex="-1" autocomplete="off" aria-hidden="true">
+
+        <div class="field-row">
+          <label>Name<input type="text" name="name" required autocomplete="name"></label>
+          <label>Email<input type="email" name="email" required autocomplete="email"></label>
+        </div>
+        <label>Message<textarea name="message" rows="6" required></textarea></label>
+        <label><span>Link to files <span class="optional">(optional)</span></span>
+          <input type="text" name="files_link" placeholder="WeTransfer, Dropbox or Google Drive link" inputmode="url"></label>
+
+        <div class="form-actions">
+          <button type="submit">Send message</button>
+          <p class="form-status" role="status" aria-live="polite"></p>
+        </div>
+        <p class="form-note">Your details are only used to reply to you.</p>
+      </form>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <span>© <span id="year"></span></span>
+    <a href="index.html">Back to work</a>
+  </footer>
+
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+  <script src="js/contact.js"></script>
+</body>
+</html>
