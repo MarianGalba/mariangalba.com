@@ -85,7 +85,22 @@ main { max-width: 1400px; margin: 0 auto; padding: 0 var(--pad) 120px; }
   margin: 0;
   overflow: hidden;
 }
+.item:not(.placeholder) { background-color: #f1f1f1; }
+/* Soft blurred preview shown until the image arrives */
+.item:not(.placeholder)::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image: var(--lqip, none);
+  background-size: cover;
+  background-position: var(--fx, 50%) var(--fy, 50%);
+  filter: blur(18px);
+  transform: scale(1.2);
+}
 .item img {
+  position: relative;
+  opacity: 0;
+  transition: opacity 0.6s ease;
   display: block;
   width: 100%;
   height: 100%;
@@ -107,6 +122,28 @@ main { max-width: 1400px; margin: 0 auto; padding: 0 var(--pad) 120px; }
 }
 
 body:not(.editing) .item:not(.placeholder) { cursor: zoom-in; }
+.item.loaded img { opacity: 1; }
+/* Video tiles */
+.item video {
+  position: relative;
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: var(--fx, 50%) var(--fy, 50%);
+}
+/* Second image that slowly crossfades with the first: holds ~6 s, fades over ~2 s */
+.item img.fade-alt {
+  position: absolute;
+  inset: 0;
+  animation: crossfade 16s ease-in-out infinite;
+}
+@keyframes crossfade {
+  0%, 37.5% { opacity: 0; }
+  50%, 87.5% { opacity: 1; }
+  100% { opacity: 0; }
+}
+@media (prefers-reduced-motion: reduce) { .item img { transition: none; } .item img.fade-alt { animation: none; opacity: 0; } }
 
 /* ---------- Full-size viewer ---------- */
 .lightbox {
@@ -121,7 +158,9 @@ body:not(.editing) .item:not(.placeholder) { cursor: zoom-in; }
   cursor: zoom-out;
 }
 .lightbox[hidden] { display: none; }
-.lightbox img { max-width: 100%; max-height: 100%; object-fit: contain; display: block; }
+.lightbox img { max-width: 100%; max-height: 100%; object-fit: contain; display: block; background: #f1f1f1; }
+.lightbox video { max-width: 100%; max-height: 100%; display: block; background: #000; cursor: default; }
+.lightbox [hidden] { display: none; }
 .lightbox button {
   position: absolute;
   border: 0;

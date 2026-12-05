@@ -79,6 +79,7 @@
         <span class="sep"></span>
         <button data-act="crop">Crop</button>
         <button data-act="replace">Replace image</button>
+        <button data-act="fade">Add fade image</button>
         <button data-act="alt">Description</button>
         <button data-act="mobile">Hide on phone</button>
         <button data-act="front">Bring to front</button>
@@ -95,7 +96,8 @@
 
   const fileInput = document.createElement('input');
   fileInput.type = 'file';
-  fileInput.accept = 'image/jpeg,image/png,image/webp,image/avif,image/gif';
+  const IMAGE_TYPES = 'image/jpeg,image/png,image/webp,image/avif,image/gif';
+  fileInput.accept = IMAGE_TYPES + ',video/mp4,video/webm';
   fileInput.style.display = 'none';
   document.body.appendChild(fileInput);
 
@@ -143,7 +145,11 @@
     canvas.querySelectorAll('.item').forEach((el) => el.classList.toggle('selected', el.dataset.id === id));
     bar.classList.toggle('has-sel', !!id);
     const it = id && find(id);
-    bar.querySelector('[data-act="crop"]').disabled = !(it && it.src);
+    const isVid = it && G.isVideo(it.src);
+    bar.querySelector('[data-act="crop"]').disabled = !(it && it.src) || isVid;
+    const fadeBtn = bar.querySelector('[data-act="fade"]');
+    fadeBtn.disabled = !(it && it.src) || isVid;
+    fadeBtn.textContent = it && it.fadeSrc ? 'Remove fade image' : 'Add fade image';
     bar.querySelector('[data-act="mobile"]').textContent = it && it.hideMobile ? 'Show on phone' : 'Hide on phone';
     updateSizeLabel();
   }
@@ -233,6 +239,15 @@
   }
 
   function naturalSize(url) {
+    if (G.isVideo(url)) {
+      return new Promise((resolve, reject) => {
+        const v = document.createElement('video');
+        v.preload = 'metadata';
+        v.onloadedmetadata = () => resolve({ w: v.videoWidth, h: v.videoHeight });
+        v.onerror = reject;
+        v.src = url;
+      });
+    }
     return new Promise((resolve, reject) => {
       const img = new Image();
       img.onload = () => resolve({ w: img.naturalWidth, h: img.naturalHeight });
@@ -245,8 +260,10 @@
     const r = await fetch('/api/upload?name=' + encodeURIComponent(file.name), { method: 'POST', body: file });
     const data = await r.json().catch(() => ({}));
     if (!r.ok) throw new Error(data.error || 'Upload failed');
+    lastPoster = data.poster || '';
     return data.src;
   }
+  let lastPoster = '';
 
   function pickFiles(multiple) {
     fileInput.multiple = multiple;
@@ -273,6 +290,7 @@
         const h = round((w * size.h) / size.w);
         if (x + w > UNITS) { x = 0; bottom += rowH + 40; rowH = 0; }
         const it = { id: newId(), src, alt: '', x, y: bottom, w, h, z: items().length + 1 };
+        if (lastPoster) it.poster = lastPoster;
         items().push(it);
         x += w + 40;
         rowH = Math.max(rowH, h);
@@ -295,6 +313,7 @@
     setStatus('Uploading…');
     try {
       it.src = await upload(file);
+      if (lastPoster) it.poster = lastPoster; else delete it.poster;
       const size = await naturalSize(it.src);
       it.h = round((it.w * size.h) / size.w); // keep width, match the new image's shape
       delete it.label; delete it.fx; delete it.fy; delete it.zoom;
@@ -305,6 +324,26 @@
       alert('Could not replace the image: ' + e.message);
       setStatus(dirty ? 'Unsaved changes' : '');
     }
+  }
+
+  // A second image that slowly crossfades with this one (e.g. another colour of the same render)
+  async function toggleFade() {
+    const it = find(selectedId);
+    if (!it) return;
+    if (it.fadeSrc) {
+      delete it.fadeSrc;
+    } else {
+      fileInput.accept = IMAGE_TYPES;
+      const [file] = await pickFiles(false);
+      fileInput.accept = IMAGE_TYPES + ',video/mp4,video/webm';
+      if (!file) return;
+      setStatus('Uploading…');
+      try { it.fadeSrc = await upload(file); }
+      catch (e) { alert('Could not add the fade image: ' + e.message); setStatus(dirty ? 'Unsaved changes' : ''); return; }
+    }
+    G.render();
+    select(it.id);
+    markDirty();
   }
 
   function editAlt() {
@@ -377,6 +416,7 @@
     ({
       crop: startCrop,
       mobile: toggleMobile,
+      fade: toggleFade,
       cropreset: resetCrop,
       cropdone: endCrop,
       toggle: toggleEditing,

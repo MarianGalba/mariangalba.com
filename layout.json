@@ -152,7 +152,7 @@
     },
     {
       "id": "p23",
-      "src": "images/rrs_sv_carbon_rear_crop_16x9_8k_sh009_pr.jpg",
+      "src": "images/rrs_sv_carbon_rear_crop_blue.jpg",
       "alt": "",
       "x": 25,
       "y": 2840,
@@ -225,7 +225,7 @@
       "src": "images/flat2-2.webp",
       "alt": "",
       "x": 495,
-      "y": 4525,
+      "y": 4455,
       "w": 390,
       "h": 259.9,
       "z": 25
@@ -235,7 +235,7 @@
       "src": "images/shot2.webp",
       "alt": "",
       "x": 65,
-      "y": 4385,
+      "y": 4315,
       "w": 450,
       "h": 675.2,
       "z": 24
@@ -245,7 +245,7 @@
       "src": "images/shiseido_cgi-1a.webp",
       "alt": "",
       "x": 655,
-      "y": 5045,
+      "y": 4975,
       "w": 300,
       "h": 375,
       "z": 26
@@ -255,7 +255,7 @@
       "src": "images/shiseido_total_revitalizer2-19292.webp",
       "alt": "",
       "x": 325,
-      "y": 5245,
+      "y": 5175,
       "w": 300,
       "h": 375.3,
       "z": 27
@@ -265,7 +265,7 @@
       "src": "images/guerlain_eyelinerb2.webp",
       "alt": "",
       "x": 0,
-      "y": 5155,
+      "y": 5085,
       "w": 300,
       "h": 375,
       "z": 28
@@ -275,7 +275,7 @@
       "src": "images/estee_lauder_night_repair-1649-kopie.webp",
       "alt": "",
       "x": 30,
-      "y": 5805,
+      "y": 5735,
       "w": 380,
       "h": 475,
       "z": 29
@@ -285,7 +285,7 @@
       "src": "images/3_4_tree_wide-kopie2.webp",
       "alt": "",
       "x": 455,
-      "y": 5750,
+      "y": 5680,
       "w": 495,
       "h": 278.3,
       "z": 30
@@ -340,7 +340,7 @@
       "src": "images/estee_lauder_night_repair-3797-kopie.webp",
       "alt": "",
       "x": 245,
-      "y": 6215,
+      "y": 6145,
       "w": 300,
       "h": 168.5,
       "z": 37
@@ -350,7 +350,7 @@
       "src": "images/3_4_portrait_tf.webp",
       "alt": "",
       "x": 625,
-      "y": 6065,
+      "y": 5995,
       "w": 300,
       "h": 375,
       "z": 35
@@ -360,7 +360,7 @@
       "src": "images/estee_lauder_night_repair-1500-kopie2.webp",
       "alt": "",
       "x": 85,
-      "y": 6330,
+      "y": 6260,
       "w": 225,
       "h": 281.3,
       "z": 36
@@ -370,7 +370,7 @@
       "src": "images/ortmzjkskv0fvpd8fvpbjkx0.avif",
       "alt": "",
       "x": 0,
-      "y": 6775,
+      "y": 6705,
       "w": 300,
       "h": 300,
       "z": 37
@@ -380,7 +380,7 @@
       "src": "images/zmrgdvyujthmbqwfrpcctmga0.webp",
       "alt": "",
       "x": 340,
-      "y": 6675,
+      "y": 6605,
       "w": 635,
       "h": 357.3,
       "z": 38
@@ -390,7 +390,7 @@
       "src": "images/mnl4x1k0rkdly0wmmgagtsa6xk.webp",
       "alt": "",
       "x": 425,
-      "y": 7050,
+      "y": 6980,
       "w": 300,
       "h": 300,
       "z": 39
@@ -400,7 +400,7 @@
       "src": "images/hvnkyuehk57ct3crkhgfqc7ets8.jpg",
       "alt": "",
       "x": 100,
-      "y": 7175,
+      "y": 7105,
       "w": 235,
       "h": 235,
       "z": 40
