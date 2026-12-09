@@ -9,6 +9,13 @@
   // The lighter 1200 px copy shown on the page (the full image opens on click)
   G.displaySrc = (it) => (G.variants[it.src] && G.variants[it.src].web) || it.src;
   G.isVideo = (src) => /\.(mp4|webm|m4v)$/i.test(src || '');
+  // A sharp copy of just the visible part of a zoomed-in crop, if it still matches the layout
+  G.cropOf = (it) => {
+    const c = G.variants['crop:' + it.id];
+    const near = (a, b) => Math.abs(a - b) < 0.01;
+    return c && c.src === it.src && near(c.fx, it.fx ?? 50) && near(c.fy, it.fy ?? 50)
+      && near(c.zoom, it.zoom || 1) && near(c.ratio, it.w / it.h) ? c : null;
+  };
   const webOf = (src) => (G.variants[src] && G.variants[src].web) || src;
 
   // Videos play silently on loop, but only while they're on screen.
@@ -54,11 +61,13 @@
         const video = el.firstElementChild;
         if (videoWatcher) videoWatcher.observe(video); else { video.autoplay = true; }
       } else if (it.src) {
-        const v = G.variants[it.src];
+        const crop = !G.editing && G.cropOf(it);
+        const v = crop || G.variants[it.src];
+        if (crop) el.classList.add('precropped');
         // A tiny blurry preview fills the frame straight away; the real image fades in over it.
         if (v && v.lqip) el.style.setProperty('--lqip', `url("${v.lqip}")`);
         const nearTop = it.y < 900;
-        el.innerHTML = `<img src="${esc(G.displaySrc(it))}" alt="${esc(it.alt || '')}" loading="${nearTop ? 'eager' : 'lazy'}"${nearTop ? ' fetchpriority="high"' : ''} decoding="async" draggable="false">`;
+        el.innerHTML = `<img src="${esc(crop ? crop.web : G.displaySrc(it))}" alt="${esc(it.alt || '')}" loading="${nearTop ? 'eager' : 'lazy'}"${nearTop ? ' fetchpriority="high"' : ''} decoding="async" draggable="false">`;
         // Optional second image that slowly fades in and out over the first
         if (it.fadeSrc) el.insertAdjacentHTML('beforeend', `<img class="fade-alt" src="${esc(webOf(it.fadeSrc))}" alt="" loading="${nearTop ? 'eager' : 'lazy'}" decoding="async" draggable="false">`);
         const img = el.firstElementChild;
