@@ -189,7 +189,9 @@ html.lb-open { overflow: hidden; }
   .nav { justify-self: end; gap: 20px; }
   .canvas { height: auto; display: flex; flex-direction: column; gap: 14px; }
   .item {
-    position: static;
+    position: relative; /* keeps the blurred preview inside its own box */
+    left: auto;
+    top: auto;
     width: 100%;
     height: auto;
     aspect-ratio: var(--w) / var(--h);
